@@ -1,0 +1,36 @@
+{
+  "name": "diagnostic-reasoning-chain-cli",
+  "version": "1.0.0",
+  "description": "诊断推理链逆向重建与偏离检测系统 - Node.js CLI界面",
+  "main": "src/index.js",
+  "bin": {
+    "drc": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "ts-node src/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": [
+    "medical",
+    "diagnosis",
+    "reasoning-chain",
+    "clinical-guidelines",
+    "medical-education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/inquirer": "^8.2.10",
+    "typescript": "^5.3.0",
+    "ts-node": "^10.9.2"
+  }
+}

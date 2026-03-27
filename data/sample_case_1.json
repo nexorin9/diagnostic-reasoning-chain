@@ -1,0 +1,32 @@
+{
+  "patient_id": "P001",
+  "chief_complaint": "发热、咳嗽3天",
+  "history": "患者3天前受凉后出现发热，体温最高38.5℃，伴有咳嗽，咳白色粘痰，无胸痛、呼吸困难。自行服用退热药后体温可下降，但反复升高。",
+  "physical_exam": "神志清，精神可。咽充血，扁桃体不大。双肺呼吸音粗，未闻及明显干湿啰音。心律齐，未闻及病理性杂音。腹软，无压痛。",
+  "lab_results": [
+    {
+      "test_name": "白细胞",
+      "value": 12.5,
+      "unit": "×10^9/L",
+      "reference_range": "3.5-9.5",
+      "is_abnormal": true
+    },
+    {
+      "test_name": "中性粒细胞",
+      "value": 78.5,
+      "unit": "%",
+      "reference_range": "40-75",
+      "is_abnormal": true
+    },
+    {
+      "test_name": "C反应蛋白",
+      "value": 45.2,
+      "unit": "mg/L",
+      "reference_range": "0-10",
+      "is_abnormal": true
+    }
+  ],
+  "diagnosis": ["社区获得性肺炎"],
+  "admission_date": "2024-01-15T10:00:00",
+  "discharge_date": null
+}

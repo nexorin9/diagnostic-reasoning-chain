@@ -1,0 +1,25 @@
+{
+  "patient_id": "P003-GAP",
+  "chief_complaint": "腹痛腹泻2天，发热1天",
+  "history": "患者2天前进食海鲜后出现腹痛，位于脐周，呈阵发性绞痛，伴有腹泻黄色水样便5-6次/日，量中等。无粘液脓血。1天前出现发热，体温最高38.3℃，服用黄连素后腹痛腹泻稍好转。为进一步诊治来诊。既往体健。",
+  "physical_exam": "体温37.8℃，脉搏82次/分，呼吸18次/分，血压118/72mmHg。神志清。皮肤巩膜无黄染。全腹软，脐周轻压痛，无反跳痛，肠鸣音活跃。肝脾肋下未及。",
+  "lab_results": [
+    {
+      "test_name": "白细胞",
+      "value": 11.2,
+      "unit": "×10^9/L",
+      "reference_range": "3.5-9.5",
+      "is_abnormal": true
+    },
+    {
+      "test_name": "中性粒细胞",
+      "value": 72.5,
+      "unit": "%",
+      "reference_range": "40-75",
+      "is_abnormal": true
+    }
+  ],
+  "diagnosis": ["急性胃肠炎"],
+  "admission_date": "2024-01-17T09:15:00",
+  "discharge_date": null
+}

@@ -1,0 +1,262 @@
+{
+  "guidelines": [
+    {
+      "guideline_id": "GL-001",
+      "disease_name": "社区获得性肺炎",
+      "disease_code": "J18.901",
+      "standard_steps": [
+        {
+          "step_order": 1,
+          "step_type": "问诊",
+          "description": "详细询问病史：起病时间、主要症状（发热、咳嗽、咳痰、胸痛、呼吸困难）、伴随症状及诊治经过",
+          "required_evidence": ["发热史", "咳嗽咳痰史", "病程时间"],
+          "optional_evidence": ["既往肺部疾病史", "近期旅游史", "动物接触史"]
+        },
+        {
+          "step_order": 2,
+          "step_type": "检查",
+          "description": "体格检查：生命体征、意识状态、肺部听诊（罗音、呼气延长）",
+          "required_evidence": ["体温", "呼吸频率", "肺部听诊结果"],
+          "optional_evidence": ["血压", "心率", "SPO2"]
+        },
+        {
+          "step_order": 3,
+          "step_type": "检查",
+          "description": "实验室检查：血常规、C反应蛋白、降钙素原、血培养、痰培养",
+          "required_evidence": ["血常规结果", "CRP或PCT"],
+          "optional_evidence": ["血培养", "痰培养", "呼吸道病原体检测"]
+        },
+        {
+          "step_order": 4,
+          "step_type": "检查",
+          "description": "影像学检查：胸部X线片或CT",
+          "required_evidence": ["胸片或CT报告"],
+          "optional_evidence": ["肺CT详细描述"]
+        },
+        {
+          "step_order": 5,
+          "step_type": "鉴别",
+          "description": "鉴别诊断：肺结核、肺癌、肺栓塞、充血性心力衰竭、过敏性肺炎",
+          "required_evidence": ["排除其他疾病的依据"],
+          "optional_evidence": ["结核相关检查", "肿瘤标志物", "心电图"]
+        },
+        {
+          "step_order": 6,
+          "step_type": "诊断",
+          "description": "综合评估：确定诊断、评估病情严重程度（CURB-65评分）、制定治疗方案",
+          "required_evidence": ["明确诊断", "CURB-65评分", "治疗方案"],
+          "optional_evidence": ["重症评估", "ICU评估"]
+        }
+      ],
+      "required_evidence": ["症状学证据", "影像学证据", "实验室炎症证据"],
+      "source": "中国成人社区获得性肺炎诊断和治疗指南(2016年版)",
+      "version": "2016",
+      "effective_date": "2016-01-01"
+    },
+    {
+      "guideline_id": "GL-002",
+      "disease_name": "急性冠脉综合征",
+      "disease_code": "I24.901",
+      "standard_steps": [
+        {
+          "step_order": 1,
+          "step_type": "问诊",
+          "description": "胸痛特征评估：部位、性质、持续时间、诱发因素、缓解方式、伴随症状（出汗、恶心、呼吸困难）",
+          "required_evidence": ["胸痛描述", "持续时间", "伴随症状"],
+          "optional_evidence": ["既往心脏病史", "危险因素（高血压、糖尿病、吸烟）"]
+        },
+        {
+          "step_order": 2,
+          "step_type": "检查",
+          "description": "体格检查：生命体征、心肺查体、双侧血压、心脏听诊（杂音、心包摩擦音）",
+          "required_evidence": ["生命体征", "心肺查体"],
+          "optional_evidence": ["双侧血压差", "颈静脉怒张"]
+        },
+        {
+          "step_order": 3,
+          "step_type": "检查",
+          "description": "心电图检查：18导联心电图，评估ST段改变、T波改变、异常Q波",
+          "required_evidence": ["心电图结果"],
+          "optional_evidence": ["床旁心电监护"]
+        },
+        {
+          "step_order": 4,
+          "step_type": "检查",
+          "description": "心肌标志物检测：肌钙蛋白I/T、CK-MB、BNP/NT-proBNP",
+          "required_evidence": ["肌钙蛋白结果", "CK-MB"],
+          "optional_evidence": ["BNP/NT-proBNP", "D-二聚体"]
+        },
+        {
+          "step_order": 5,
+          "step_type": "检查",
+          "description": "急诊血常规、凝血功能、肝肾功能、血糖、血脂",
+          "required_evidence": ["血常规", "凝血功能", "肾功能"],
+          "optional_evidence": ["肝功能", "血脂", "血糖"]
+        },
+        {
+          "step_order": 6,
+          "step_type": "鉴别",
+          "description": "鉴别诊断：主动脉夹层、肺栓塞、张力性气胸、心包填塞、反流性食管炎",
+          "required_evidence": ["排除主动脉夹层", "排除肺栓塞"],
+          "optional_evidence": ["主动脉CTA", "肺CTA"]
+        },
+        {
+          "step_order": 7,
+          "step_type": "诊断",
+          "description": "分型与危险分层：STEMI/NSTEMI/UA，GRACE评分，制定再灌注策略",
+          "required_evidence": ["明确分型", "危险分层", "治疗策略"],
+          "optional_evidence": ["急诊PCI评估", "溶栓评估"]
+        }
+      ],
+      "required_evidence": ["典型胸痛症状", "心电图改变", "心肌标志物升高"],
+      "source": "急性冠脉综合征急诊快速诊疗指南",
+      "version": "2019",
+      "effective_date": "2019-04-01"
+    },
+    {
+      "guideline_id": "GL-003",
+      "disease_name": "急性胃炎",
+      "disease_code": "K29.102",
+      "standard_steps": [
+        {
+          "step_order": 1,
+          "step_type": "问诊",
+          "description": "病史采集：上腹部不适/疼痛性质、恶心呕吐、呕血黑便、纳差；诱因（饮食不当、饮酒、药物服用）",
+          "required_evidence": ["消化道症状", "诱因"],
+          "optional_evidence": ["既往胃病史", "Hp感染史", "非甾体抗炎药服用史"]
+        },
+        {
+          "step_order": 2,
+          "step_type": "检查",
+          "description": "体格检查：腹部压痛部位、反跳痛、肠鸣音",
+          "required_evidence": ["腹部查体"],
+          "optional_evidence": ["生命体征（排除休克）"]
+        },
+        {
+          "step_order": 3,
+          "step_type": "检查",
+          "description": "实验室检查：血常规、大便常规+潜血、必要时胃镜",
+          "required_evidence": ["血常规"],
+          "optional_evidence": ["大便潜血", "胃镜"]
+        },
+        {
+          "step_order": 4,
+          "step_type": "诊断",
+          "description": "诊断与鉴别：确定急性胃炎类型，排除消化性溃疡、胃癌等器质性疾病",
+          "required_evidence": ["明确诊断", "排除报警症状"],
+          "optional_evidence": ["Hp检测", "胃镜活检"]
+        }
+      ],
+      "required_evidence": ["上消化道症状", "诱因"],
+      "source": "中国急性胃炎诊治专家共识",
+      "version": "2018",
+      "effective_date": "2018-01-01"
+    },
+    {
+      "guideline_id": "GL-004",
+      "disease_name": "2型糖尿病",
+      "disease_code": "E11.901",
+      "standard_steps": [
+        {
+          "step_order": 1,
+          "step_type": "问诊",
+          "description": "病史采集：三多一少症状、既往血糖情况、伴随疾病（高血压、高血脂）、家族史、生活方式",
+          "required_evidence": ["典型症状", "既往血糖史"],
+          "optional_evidence": ["家族史", "生活方式评估"]
+        },
+        {
+          "step_order": 2,
+          "step_type": "检查",
+          "description": "体格检查：BMI、腰围、血压、足部检查、眼底检查",
+          "required_evidence": ["BMI", "血压"],
+          "optional_evidence": ["足部血管搏动", "眼底"]
+        },
+        {
+          "step_order": 3,
+          "step_type": "检查",
+          "description": "实验室检查：空腹血糖、餐后2h血糖、糖化血红蛋白、肝肾功能、血脂谱",
+          "required_evidence": ["FPG", "HbA1c"],
+          "optional_evidence": ["OGTT", "血脂", "肝肾功能"]
+        },
+        {
+          "step_order": 4,
+          "step_type": "检查",
+          "description": "并发症筛查：尿微量白蛋白/肌酐比值、眼底血管造影、神经传导速度、心电图",
+          "required_evidence": ["尿ACR"],
+          "optional_evidence": ["颈动脉彩超", "下肢血管彩超", "心电图"]
+        },
+        {
+          "step_order": 5,
+          "step_type": "鉴别",
+          "description": "鉴别诊断：1型糖尿病、特殊类型糖尿病、妊娠糖尿病",
+          "required_evidence": ["分型依据"],
+          "optional_evidence": ["GAD抗体", "IA-2抗体", "C肽"]
+        },
+        {
+          "step_order": 6,
+          "step_type": "诊断",
+          "description": "综合评估：制定血糖控制目标、降糖方案、并发症管理计划",
+          "required_evidence": ["明确诊断分型", "控制目标", "治疗方案"],
+          "optional_evidence": ["胰岛素方案", "并发症治疗"]
+        }
+      ],
+      "required_evidence": ["血糖异常证据", "分型依据"],
+      "source": "中国2型糖尿病防治指南(2020年版)",
+      "version": "2020",
+      "effective_date": "2020-01-01"
+    },
+    {
+      "guideline_id": "GL-005",
+      "disease_name": "原发性高血压",
+      "disease_code": "I10.x00",
+      "standard_steps": [
+        {
+          "step_order": 1,
+          "step_type": "问诊",
+          "description": "病史采集：血压发现时间、最高血压水平、伴随症状、既往病史、生活方式（钠盐摄入、饮酒、吸烟、运动）",
+          "required_evidence": ["血压病史", "最高血压值"],
+          "optional_evidence": ["靶器官损害症状", "继发性高血压筛查"]
+        },
+        {
+          "step_order": 2,
+          "step_type": "检查",
+          "description": "体格检查：诊室血压（双上肢）、立卧位血压、心率、心脏听诊、颈动脉杂音、下肢水肿",
+          "required_evidence": ["规范血压测量", "心率"],
+          "optional_evidence": ["双上肢血压差", "心杂音"]
+        },
+        {
+          "step_order": 3,
+          "step_type": "检查",
+          "description": "实验室检查：血常规、尿常规、血糖、血脂、肾功能、电解质、尿酸",
+          "required_evidence": ["肾功能", "血脂", "血糖"],
+          "optional_evidence": ["电解质", "尿微量白蛋白"]
+        },
+        {
+          "step_order": 4,
+          "step_type": "检查",
+          "description": "辅助检查：心电图、胸部X线、超声心动图、颈动脉彩超",
+          "required_evidence": ["心电图"],
+          "optional_evidence": ["超声心动图", "颈动脉彩超"]
+        },
+        {
+          "step_order": 5,
+          "step_type": "鉴别",
+          "description": "继发性高血压筛查：肾实质性、肾血管性、原发性醛固酮增多症、嗜铬细胞瘤、阻塞性睡眠呼吸暂停",
+          "required_evidence": ["继发性高血压排除依据"],
+          "optional_evidence": ["肾动脉超声", "醛固酮/肾素比值", "睡眠监测"]
+        },
+        {
+          "step_order": 6,
+          "step_type": "诊断",
+          "description": "危险分层与治疗：确定分级、危险分层、制定降压方案、生活方式干预",
+          "required_evidence": ["血压分级", "危险分层", "治疗方案"],
+          "optional_evidence": ["心血管风险评估"]
+        }
+      ],
+      "required_evidence": ["血压测量值", "危险因素"],
+      "source": "中国高血压防治指南(2018年修订版)",
+      "version": "2018",
+      "effective_date": "2018-01-01"
+    }
+  ]
+}
